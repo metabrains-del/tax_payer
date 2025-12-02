@@ -1,0 +1,13 @@
+name: Simple CI Pipeline
+
+on: [push]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repo
+        uses: actions/checkout@v3
+
+      - name: Run a Test Command
+        run: echo "CI is running successfully!"
